@@ -7,6 +7,8 @@ from scraper import scrape_website
 from nlp_processor import interpret_query
 
 
+import utils.transport
+import utils.session
 def main():
     print("Welcome to the AI-Powered Web Scraper!")
 
